@@ -1,0 +1,7 @@
+{
+  "description": "Unity 6 Game Architect & Producer application powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "App"
+}
